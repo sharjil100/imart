@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# next.js build output
+.next/
+out/
+build/
+
+# agent / IDE local config — CONTAINS SECRETS (OpenAI API key). Never commit.
+.claude/
+
+# debug screenshots generated during development
+/sc-*.png
+/shot-*.png
+
+# env files
+.env
+.env.*
+
+# logs & os
+*.log
+.DS_Store
+Thumbs.db
